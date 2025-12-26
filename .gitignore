@@ -1,0 +1,52 @@
+# ======================
+# Node / Frontend
+# ======================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+frontend/build/
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# Python / ML
+# ======================
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Python ML artifacts (optional)
+*.pt
+*.pth
+*.onnx
+
+# ======================
+# Logs / Cache
+# ======================
+logs/
+*.log
+.cache/
+
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ======================
+# Docker
+# ======================
+volumes/
