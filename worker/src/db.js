@@ -22,7 +22,7 @@ async function savePostAndAnalysis(post, analysis) {
         post.source,
         post.content,
         post.author,
-        post.created_at,
+        new Date(),
       ],
     );
 

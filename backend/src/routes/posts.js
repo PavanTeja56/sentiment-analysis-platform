@@ -14,18 +14,7 @@ const pool = new Pool({
 // GET /api/posts?page=1&pageSize=20
 router.get('/posts', async (req, res) => {
   try {
-    // In tests, avoid touching the real DB
-    if (process.env.NODE_ENV === 'test') {
-      return res.json({
-        items: [],
-        pagination: {
-          page: 1,
-          pageSize: 5,
-          totalItems: 0,
-          totalPages: 1,
-        },
-      });
-    }
+
 
     const page = Math.max(parseInt(req.query.page || '1', 10), 1);
     const pageSize = Math.min(

@@ -150,7 +150,8 @@ export function Dashboard() {
                 {posts.map((p) => (
                   <tr key={p.postId} className="hover:bg-gray-50/50 transition-colors duration-200">
                     <td className="px-6 py-4 whitespace-nowrap text-sm font-mono text-gray-900">
-                      {new Date(p.createdAt).toLocaleString()}
+                      {/* {new Date(p.createdAt).toLocaleString()} */}
+                      {new Date(p.createdAt).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}
                     </td>
                     <td className="px-6 py-4 whitespace-nowrap">
                       <span className="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">
